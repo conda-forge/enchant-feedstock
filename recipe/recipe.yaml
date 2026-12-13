@@ -21,7 +21,7 @@ build:
 requirements:
   build:
     - make
-    - pkg-config
+    - pkgconf
     - autoconf
     - automake
     - libtool
