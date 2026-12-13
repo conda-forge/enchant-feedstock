@@ -2,7 +2,7 @@ schema_version: 1
 
 context:
   name: enchant
-  version: "2.8.15"
+  version: "2.8.22"
 
 package:
   name: ${{ name }}
@@ -10,7 +10,7 @@ package:
 
 source:
   url: https://github.com/rrthomas/${{ name }}/releases/download/v${{ version }}/enchant-${{ version }}.tar.gz
-  sha256: d3fd9e4170bfb5110b0bda577fe764a38fb606b3c25d2f0c3840234521ff1252
+  sha256: f3e79415f72d9a164093fda774f38744549ce7ce8203e644e3034d858204b32d
   patches:
     - hunspell-dictionaries.patch
 
@@ -21,7 +21,7 @@ build:
 requirements:
   build:
     - make
-    - pkg-config
+    - pkgconf
     - autoconf
     - automake
     - libtool
